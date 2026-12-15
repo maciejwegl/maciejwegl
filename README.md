@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi I'm Maciek 👋
 
-<!--
-**maciejwegl/maciejwegl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Developer in progress 🚀
 
-Here are some ideas to get you started:
+Coming from the biotechnology industry, now turning coffee ☕ and curiosity into code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+💻 Currently working with:
+React · TypeScript · JavaScript · Node.js · Express · PostgreSQL
+
+
+
+🛠️ Things I enjoy:
+
+ * Building web applications and figuring out how things work under the hood.
+
+ * Working across frontend and backend.
+
+ * Understanding business processes and translating business logic into practical application features.
+
+ * Solving problems, debugging and occasionally wondering why it worked five minutes ago.
+
+ * Exploring AI-powered coding tools to improve workflows, boost productivity and find smarter ways to build software.
+
+
+
+
+🌱 Currently learning:
+Building reliable full-stack applications, improving software architecture and writing better code.
+
+
+
+🤖 AI helps me work smarter and build more efficiently — but it's my sidekick, not my replacement.
+
+Still learning, still building, still breaking things (mostly intentionally). 😄
